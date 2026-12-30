@@ -5,7 +5,7 @@ package com.sample.foo.simplelocationapp;
  */
 
 public class Config {
-    public static final String FIREBASE_URL = "https://simplelocationapp-fc341.firebaseio.com/";
+    public static final String FIREBASE_URL = "https://YOUR_PROJECT_ID.firebaseio.com/";
 
 
 }
